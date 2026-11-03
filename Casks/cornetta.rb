@@ -1,6 +1,6 @@
 cask "cornetta" do
-  version "0.3.5"
-  sha256 "087af3d8961acdb7dca0ccd7e7596c055a7664437b964fe896e3827ec5dabaf5"
+  version "0.4.0"
+  sha256 "5208a8f4d988244db87e95fa8b2f3efe587a13350e0a65db8ec5778c68d526fb"
 
   url "https://cornetta.stellakamikaze.org/downloads/Cornetta-#{version}.dmg"
   name "Cornetta"
