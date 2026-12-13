@@ -2,17 +2,13 @@ cask "cornetta" do
   version "0.4.0"
   sha256 "5208a8f4d988244db87e95fa8b2f3efe587a13350e0a65db8ec5778c68d526fb"
 
-  url "https://cornetta.stellakamikaze.org/downloads/Cornetta-#{version}.dmg"
+  url "https://github.com/stellakamikaze/cornetta/releases/download/v#{version}/Cornetta-#{version}.dmg"
   name "Cornetta"
   desc "Call recorder: your voice and the others' in one file, with any app"
-  homepage "https://cornetta.stellakamikaze.org/"
+  homepage "https://github.com/stellakamikaze/cornetta"
 
-  livecheck do
-    url "https://cornetta.stellakamikaze.org/appcast.xml"
-    strategy :sparkle, &:short_version
-  end
+  disable! date: "2026-12-13", because: :discontinued
 
-  auto_updates true
   depends_on macos: :sonoma
 
   app "Cornetta.app"
